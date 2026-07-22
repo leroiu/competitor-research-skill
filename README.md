@@ -5,7 +5,7 @@
 ## 安装
 
 ```bash
-npx skills add <你的GitHub用户名>/<repo名>
+npx skills add leroiu/competitor-research-skill
 ```
 
 安装后在 Claude Code 中通过 `/competitor-research` 或直接说"帮我做竞品调研"即可触发。
